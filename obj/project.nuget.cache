@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "dgZGOQ4G7pu2S1GL/d0/LnipEBRUlGZt6MdJpez4QvvU+3gjlInDwgquZhQPJiwYeqx84cjoklLJeRcBh/qpXQ==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Alunos\\source\\repos\\ProjetoSimples\\ProjetoSimples.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Alunos\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\6.0.0\\microsoft.extensions.logging.abstractions.6.0.0.nupkg.sha512",
+    "C:\\Users\\Alunos\\.nuget\\packages\\npgsql\\7.0.6\\npgsql.7.0.6.nupkg.sha512",
+    "C:\\Users\\Alunos\\.nuget\\packages\\system.runtime.compilerservices.unsafe\\6.0.0\\system.runtime.compilerservices.unsafe.6.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
